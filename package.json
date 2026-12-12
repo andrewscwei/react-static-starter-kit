@@ -37,6 +37,7 @@
     "ejs": "^7.0.2",
     "eslint": "^10.17.0",
     "eslint-plugin-perfectionist": "^5.14.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
     "happy-dom": "^21.0.4",
     "html-minifier-terser": "^7.2.0",
     "jiti": "^2.7.0",
