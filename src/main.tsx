@@ -22,11 +22,13 @@ function render() {
   const container = window.document.getElementById('root')
   if (!container) throw Error('Invalid application root')
 
-  createRoot(container).render((
-    <App>
-      <RouterProvider router={createBrowserRouter(routes, { basename: BASE_PATH })}/>
-    </App>
-  ))
+  createRoot(container).render(
+    (
+      <App>
+        <RouterProvider router={createBrowserRouter(routes, { basename: BASE_PATH })}/>
+      </App>
+    ),
+  )
 
   debug('Initializing client...', 'OK')
 }
